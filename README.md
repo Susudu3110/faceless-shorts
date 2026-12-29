@@ -92,6 +92,10 @@ A QC job checks the scene, rebuilds the mix and uploads a contact sheet; one run
 
 Issues and PRs are welcome — see [`CONTRIBUTING.md`](CONTRIBUTING.md) for good first tasks, how to add a style, and what we look for in a PR.
 
+## Related tools
+
+- **[microtools](https://github.com/Susudu3110/microtools)** — 12 tiny zero-dependency CLI tools for creators and developers: caption line chunking (`words2caps`), subtitle cleanup (`srtkit`), contact sheets, loudness normalization, safe-zone overlays, YouTube chapters, and more.
+
 ## Credits & licenses
 
 - Fonts included are open (Inter, Caladea) under the SIL Open Font License.
