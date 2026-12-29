@@ -89,7 +89,7 @@ def run(path, sheet_dir=None):
     }
     if sheet_dir:
         os.makedirs(sheet_dir, exist_ok=True)
-        tmp = tempfile.mkdtemp(dir="/tmp/opencode")
+        tmp = tempfile.mkdtemp()
         subprocess.run(["ffmpeg", "-v", "error", "-i", path,
                         "-vf", f"fps=1,scale=180:320,tile=8x{'8' if n > 60 else '4'}:padding=4:color=black,"
                         "-frames:v", "1", "-q:v", "3", os.path.join(sheet_dir, "sheet.jpg")], check=False)
